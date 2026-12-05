@@ -42,7 +42,7 @@
   }
  ],
  "sources": [
-  "Engineering/RTO-144/M490N/M490N.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490N-Stereo-Input-Module/PINOUTS/M490N.rto144.json",
   "Modules/INPUT-PRE-AMPS/M490N/MANUALS/1985 - M490N - Stereo Input Module (2).pdf",
   "Modules/INPUT-PRE-AMPS/M490N/MECHANICAL/1985 - M490N - 490-04-028.jpg",
   "Modules/INPUT-PRE-AMPS/M490N/SCHEMATICS/1985 - M490N - 490-02-014 - STEREO INPUT MODULE SCHEMATIC.jpg",
@@ -171,6 +171,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M490N/M490N.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490N-Stereo-Input-Module/PINOUTS/M490N.rto144.json"
  }
 }
