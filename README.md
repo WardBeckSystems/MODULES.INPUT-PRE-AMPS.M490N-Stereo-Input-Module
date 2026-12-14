@@ -15,6 +15,8 @@ Ward-Beck Systems M490N, 1985|18. Wiki page: [M490N on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [3 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1985 - M490N - P005 - 1-2.jpg](MANUALS/1985%20-%20M490N%20-%20P005%20-%201-2.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
